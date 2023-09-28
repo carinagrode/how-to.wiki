@@ -1,1 +1,17 @@
-A collection of short how-tos for HTML, CSS, JavaScript, Git commands and Markdown.
+# How to
+
+## HTML & CSS
+
+* Navigation Bar
+* [Sticky Footer](https://github.com/carinagrode/how-to/wiki/Sticky-Footer)
+
+## JavaScript
+
+## Git & GitHub
+
+* Create & clone a repo
+* Other Git commands
+
+## Markdown
+
+* [How to write Markdown for Github](https://github.com/carinagrode/how-to/wiki/Markdown)
