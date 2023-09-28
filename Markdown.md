@@ -17,7 +17,6 @@ How to write Markdown for GitHub .md files
 # Code
 
 * Wrap small inline code blocks like `git push` in \` before and after
-
 * Wrap longer code blocks in ``` up and down
 * You can specify the language after the first ``` for syntax highlighting
 
@@ -30,7 +29,6 @@ How to write Markdown for GitHub .md files
 # Highlights
 
 * Make text bold by putting ** before and after **the important part**
-
 * Create a strikethrough by putting \~~ before and after ~~the deleted part~~
 
 # Escape
