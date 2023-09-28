@@ -2,6 +2,7 @@
 
 ## HTML & CSS
 
+* HTML Boilerplate
 * Navigation Bar
 * [Sticky Footer](https://github.com/carinagrode/how-to/wiki/Sticky-Footer)
 
