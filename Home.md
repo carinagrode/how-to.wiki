@@ -4,7 +4,7 @@
 
 * HTML Boilerplate
 * Navigation Bar
-* [Center a div]
+* [Center a div](https://github.com/carinagrode/how-to/wiki/Center-a-div)
 * [Sticky Footer](https://github.com/carinagrode/how-to/wiki/Sticky-Footer)
 
 ## JavaScript
