@@ -7,6 +7,8 @@
 
 * `git status`shows you the status of your files
 * `git log --oneline` shows you all the commits you've done
+* `git checkout 0123456` lets you travel to an older commit with the number 0123456. Look in the editor to see the differences
+* `git checkout main` lets you travel back for making the changes
 
 * `git -v` or `git --version` shows you your git version
 
